@@ -132,5 +132,5 @@ for (k in 1:dim(sp_sim_count)[1]) {
 }
 
 
-Cauchy2 <- p.adjust(Cauchy1, method = "holm", n = length(Cauchy1))
+Cauchy_adjust <- p.adjust(Cauchy1, method = "holm", n = length(Cauchy1))
 
